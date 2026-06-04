@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Blog Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Blog Platform</h1>
+      <div id="auth">
+        <input id="username" placeholder="username">
+        <input id="password" placeholder="password" type="password">
+        <button id="registerBtn">Register</button>
+        <button id="loginBtn">Login</button>
+        <button id="logoutBtn" style="display:none">Logout</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="createPost" style="display:none">
+        <h2>Create Post</h2>
+        <input id="postTitle" placeholder="Title">
+        <textarea id="postContent" placeholder="Content"></textarea>
+        <button id="createPostBtn">Publish</button>
+      </section>
+
+      <section id="posts">
+        <h2>Posts</h2>
+        <div id="postsList"></div>
+      </section>
+
+      <section id="viewPost" style="display:none">
+        <button id="backBtn">Back</button>
+        <h2 id="viewTitle"></h2>
+        <p id="viewMeta"></p>
+        <div id="viewContent"></div>
+        <h3>Comments</h3>
+        <div id="comments"></div>
+        <div id="commentForm" style="display:none">
+          <textarea id="commentContent" placeholder="Write a comment..."></textarea>
+          <button id="addCommentBtn">Add Comment</button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
