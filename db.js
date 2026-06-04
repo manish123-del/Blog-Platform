@@ -1,9 +1,9 @@
-const sqlite3 = require('sqlite3');
-const { open } = require('sqlite');
-const fs = require('fs');
-const path = require('path');
+const sqlite3 = require("sqlite3");
+const { open } = require("sqlite");
+const fs = require("fs");
+const path = require("path");
 
-const DB_FILE = process.env.DB_FILE || './data/blog.db';
+const DB_FILE = process.env.DB_FILE || "./data/blog.db";
 
 async function init() {
   const dir = path.dirname(DB_FILE);
@@ -55,5 +55,5 @@ module.exports = {
   async all(sql, params = []) {
     const db = await _dbPromise;
     return db.all(sql, params);
-  }
+  },
 };
